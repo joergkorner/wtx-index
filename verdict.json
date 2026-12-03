@@ -1,55 +1,6 @@
 {
- "generated": "2026-12-02T07:09+00:00",
+ "generated": "2026-12-03T11:56+00:00",
  "results": [
-  {
-   "date": "2026-12-02",
-   "hour": 12,
-   "checks": [
-    {
-     "no": 1,
-     "name": "pattern",
-     "passed": true,
-     "detail": "west-to-east MSLP rise +6.1 hPa -> lee trough in the west"
-    },
-    {
-     "no": 2,
-     "name": "river",
-     "passed": true,
-     "detail": "max low-level wind 70 km/h from 189 deg at 467 m AGL (lon -101.5)"
-    },
-    {
-     "no": 3,
-     "name": "lid",
-     "passed": false,
-     "detail": "no capping inversion found"
-    },
-    {
-     "no": 4,
-     "name": "hold",
-     "passed": false,
-     "detail": "no lid - not evaluated"
-    },
-    {
-     "no": 5,
-     "name": "fuel",
-     "passed": false,
-     "detail": "no lid - not evaluated"
-    },
-    {
-     "no": 6,
-     "name": "dryline found",
-     "passed": false,
-     "detail": "no clear surface moisture gradient - boundary position uncertain"
-    }
-   ],
-   "yes": 2,
-   "verdict": "pattern not present",
-   "start_lon": null,
-   "jet_kmh": 70,
-   "course": null,
-   "jet_to": 9,
-   "tail_kmh": null
-  },
   {
    "date": "2026-12-03",
    "hour": 12,
@@ -58,13 +9,13 @@
      "no": 1,
      "name": "pattern",
      "passed": false,
-     "detail": "west-to-east MSLP rise +0.9 hPa -> no trough signal"
+     "detail": "west-to-east MSLP rise -0.4 hPa -> no trough signal"
     },
     {
      "no": 2,
      "name": "river",
      "passed": false,
-     "detail": "max low-level wind 70 km/h from 261 deg at 931 m AGL (lon -99.5) - want >=35 km/h from 140-220 deg"
+     "detail": "max low-level wind 53 km/h from 262 deg at 929 m AGL (lon -101.5) - want >=35 km/h from 140-220 deg"
     },
     {
      "no": 3,
@@ -94,10 +45,10 @@
    "yes": 1,
    "verdict": "pattern not present",
    "start_lon": -99.5,
-   "jet_kmh": 70,
-   "course": 10,
-   "jet_to": 81,
-   "tail_kmh": 23
+   "jet_kmh": 53,
+   "course": 4,
+   "jet_to": 82,
+   "tail_kmh": 11
   },
   {
    "date": "2026-12-04",
@@ -107,31 +58,31 @@
      "no": 1,
      "name": "pattern",
      "passed": false,
-     "detail": "west-to-east MSLP rise +0.1 hPa -> no trough signal"
+     "detail": "west-to-east MSLP rise +0.7 hPa -> no trough signal"
     },
     {
      "no": 2,
      "name": "river",
      "passed": false,
-     "detail": "max low-level wind 45 km/h from 258 deg at 217 m AGL (lon -101.5) - want >=35 km/h from 140-220 deg"
+     "detail": "max low-level wind 42 km/h from 298 deg at 467 m AGL (lon -99.5) - want >=35 km/h from 140-220 deg"
     },
     {
      "no": 3,
      "name": "lid",
      "passed": false,
-     "detail": "inversion at 695 m AGL - outside the 1200-2800 m working band"
+     "detail": "inversion at 2843 m AGL - outside the 1200-2800 m working band"
     },
     {
      "no": 4,
      "name": "hold",
      "passed": true,
-     "detail": "CAPE above the lid ~12 J/kg -> gun not loaded"
+     "detail": "CAPE above the lid ~0 J/kg -> gun not loaded"
     },
     {
      "no": 5,
      "name": "fuel",
      "passed": true,
-     "detail": "buoyancy below the lid ~387 J/kg -> thermals"
+     "detail": "buoyancy below the lid ~240 J/kg -> thermals"
     },
     {
      "no": 6,
@@ -143,9 +94,9 @@
    "yes": 2,
    "verdict": "pattern not present",
    "start_lon": null,
-   "jet_kmh": 45,
+   "jet_kmh": 42,
    "course": null,
-   "jet_to": 78,
+   "jet_to": 118,
    "tail_kmh": null
   },
   {
@@ -155,14 +106,14 @@
     {
      "no": 1,
      "name": "pattern",
-     "passed": true,
-     "detail": "west-to-east MSLP rise +1.9 hPa -> lee trough in the west"
+     "passed": false,
+     "detail": "west-to-east MSLP rise +1.3 hPa -> no trough signal"
     },
     {
      "no": 2,
      "name": "river",
      "passed": true,
-     "detail": "max low-level wind 40 km/h from 201 deg at 651 m AGL (lon -98.5)"
+     "detail": "max low-level wind 44 km/h from 192 deg at 412 m AGL (lon -98.5)"
     },
     {
      "no": 3,
@@ -189,13 +140,13 @@
      "detail": "boundary near -102.0 deg -> start the line around -101.0 deg"
     }
    ],
-   "yes": 3,
+   "yes": 2,
    "verdict": "pattern not present",
    "start_lon": -101.0,
-   "jet_kmh": 40,
+   "jet_kmh": 44,
    "course": 19,
-   "jet_to": 21,
-   "tail_kmh": 40
+   "jet_to": 12,
+   "tail_kmh": 43
   },
   {
    "date": "2026-12-06",
@@ -205,46 +156,95 @@
      "no": 1,
      "name": "pattern",
      "passed": false,
-     "detail": "west-to-east MSLP rise -6.1 hPa -> no trough signal"
+     "detail": "west-to-east MSLP rise -4.5 hPa -> no trough signal"
     },
     {
      "no": 2,
      "name": "river",
      "passed": false,
-     "detail": "max low-level wind 66 km/h from 288 deg at 1053 m AGL (lon -100.5) - want >=35 km/h from 140-220 deg"
+     "detail": "max low-level wind 68 km/h from 296 deg at 560 m AGL (lon -100.5) - want >=35 km/h from 140-220 deg"
     },
     {
      "no": 3,
      "name": "lid",
      "passed": false,
-     "detail": "no capping inversion found"
+     "detail": "inversion at 1047 m AGL - outside the 1200-2800 m working band"
     },
     {
      "no": 4,
      "name": "hold",
-     "passed": false,
-     "detail": "no lid - not evaluated"
+     "passed": true,
+     "detail": "CAPE above the lid ~0 J/kg -> gun not loaded"
     },
     {
      "no": 5,
      "name": "fuel",
-     "passed": false,
-     "detail": "no lid - not evaluated"
+     "passed": true,
+     "detail": "buoyancy below the lid ~224 J/kg -> thermals"
     },
     {
      "no": 6,
      "name": "dryline found",
-     "passed": true,
-     "detail": "boundary near -99.0 deg -> start the line around -98.0 deg"
+     "passed": false,
+     "detail": "no clear surface moisture gradient - boundary position uncertain"
     }
    ],
-   "yes": 1,
+   "yes": 2,
    "verdict": "pattern not present",
-   "start_lon": -98.0,
-   "jet_kmh": 66,
-   "course": 343,
-   "jet_to": 108,
-   "tail_kmh": -38
+   "start_lon": null,
+   "jet_kmh": 68,
+   "course": null,
+   "jet_to": 116,
+   "tail_kmh": null
+  },
+  {
+   "date": "2026-12-07",
+   "hour": 12,
+   "checks": [
+    {
+     "no": 1,
+     "name": "pattern",
+     "passed": false,
+     "detail": "west-to-east MSLP rise -2.6 hPa -> no trough signal"
+    },
+    {
+     "no": 2,
+     "name": "river",
+     "passed": false,
+     "detail": "max low-level wind 42 km/h from 5 deg at 724 m AGL (lon -99.5) - want >=35 km/h from 140-220 deg"
+    },
+    {
+     "no": 3,
+     "name": "lid",
+     "passed": false,
+     "detail": "inversion at 957 m AGL - outside the 1200-2800 m working band"
+    },
+    {
+     "no": 4,
+     "name": "hold",
+     "passed": true,
+     "detail": "CAPE above the lid ~0 J/kg -> gun not loaded"
+    },
+    {
+     "no": 5,
+     "name": "fuel",
+     "passed": true,
+     "detail": "buoyancy below the lid ~239 J/kg -> thermals"
+    },
+    {
+     "no": 6,
+     "name": "dryline found",
+     "passed": false,
+     "detail": "no clear surface moisture gradient - boundary position uncertain"
+    }
+   ],
+   "yes": 2,
+   "verdict": "pattern not present",
+   "start_lon": null,
+   "jet_kmh": 42,
+   "course": null,
+   "jet_to": 185,
+   "tail_kmh": null
   }
  ]
 }
