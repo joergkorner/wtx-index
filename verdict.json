@@ -1,55 +1,6 @@
 {
- "generated": "2026-12-21T19:24+00:00",
+ "generated": "2026-12-22T17:05+00:00",
  "results": [
-  {
-   "date": "2026-12-21",
-   "hour": 12,
-   "checks": [
-    {
-     "no": 1,
-     "name": "pattern",
-     "passed": true,
-     "detail": "west-to-east MSLP rise +3.7 hPa -> lee trough in the west"
-    },
-    {
-     "no": 2,
-     "name": "river",
-     "passed": true,
-     "detail": "max low-level wind 52 km/h from 212 deg at 641 m AGL (lon -98.5)"
-    },
-    {
-     "no": 3,
-     "name": "lid",
-     "passed": false,
-     "detail": "inversion at 877 m AGL - outside the 1200-2800 m working band"
-    },
-    {
-     "no": 4,
-     "name": "hold",
-     "passed": true,
-     "detail": "CAPE above the lid ~8 J/kg -> gun not loaded"
-    },
-    {
-     "no": 5,
-     "name": "fuel",
-     "passed": true,
-     "detail": "buoyancy below the lid ~205 J/kg -> thermals"
-    },
-    {
-     "no": 6,
-     "name": "dryline found",
-     "passed": true,
-     "detail": "boundary near -102.0 deg -> start the line around -101.0 deg"
-    }
-   ],
-   "yes": 5,
-   "verdict": "4-5/6 - inspect the soundings",
-   "start_lon": -101.0,
-   "jet_kmh": 52,
-   "course": 25,
-   "jet_to": 32,
-   "tail_kmh": 51
-  },
   {
    "date": "2026-12-22",
    "hour": 12,
@@ -58,31 +9,31 @@
      "no": 1,
      "name": "pattern",
      "passed": true,
-     "detail": "west-to-east MSLP rise +2.4 hPa -> lee trough in the west"
+     "detail": "west-to-east MSLP rise +2.7 hPa -> lee trough in the west"
     },
     {
      "no": 2,
      "name": "river",
-     "passed": false,
-     "detail": "max low-level wind 74 km/h from 258 deg at 1157 m AGL (lon -103.5) - want >=35 km/h from 140-220 deg"
+     "passed": true,
+     "detail": "max low-level wind 63 km/h from 210 deg at 754 m AGL (lon -100.5)"
     },
     {
      "no": 3,
      "name": "lid",
      "passed": false,
-     "detail": "no capping inversion found"
+     "detail": "inversion at 754 m AGL - outside the 1200-2800 m working band"
     },
     {
      "no": 4,
      "name": "hold",
-     "passed": false,
-     "detail": "no lid - not evaluated"
+     "passed": true,
+     "detail": "CAPE above the lid ~6 J/kg -> gun not loaded"
     },
     {
      "no": 5,
      "name": "fuel",
-     "passed": false,
-     "detail": "no lid - not evaluated"
+     "passed": true,
+     "detail": "buoyancy below the lid ~431 J/kg -> thermals"
     },
     {
      "no": 6,
@@ -91,13 +42,13 @@
      "detail": "boundary near -103.0 deg -> start the line around -102.0 deg"
     }
    ],
-   "yes": 2,
-   "verdict": "pattern not present",
+   "yes": 5,
+   "verdict": "4-5/6 - inspect the soundings",
    "start_lon": -102.0,
-   "jet_kmh": 74,
+   "jet_kmh": 63,
    "course": 17,
-   "jet_to": 78,
-   "tail_kmh": 36
+   "jet_to": 30,
+   "tail_kmh": 62
   },
   {
    "date": "2026-12-23",
@@ -107,45 +58,45 @@
      "no": 1,
      "name": "pattern",
      "passed": false,
-     "detail": "west-to-east MSLP rise -5.0 hPa -> no trough signal"
+     "detail": "west-to-east MSLP rise -5.5 hPa -> no trough signal"
     },
     {
      "no": 2,
      "name": "river",
      "passed": false,
-     "detail": "max low-level wind 81 km/h from 292 deg at 1016 m AGL (lon -98.5) - want >=35 km/h from 140-220 deg"
+     "detail": "max low-level wind 77 km/h from 303 deg at 1028 m AGL (lon -98.5) - want >=35 km/h from 140-220 deg"
     },
     {
      "no": 3,
      "name": "lid",
-     "passed": true,
-     "detail": "capping inversion at 1256 m AGL"
+     "passed": false,
+     "detail": "inversion at 796 m AGL - outside the 1200-2800 m working band"
     },
     {
      "no": 4,
      "name": "hold",
-     "passed": true,
-     "detail": "CAPE above the lid ~36 J/kg -> gun not loaded"
+     "passed": false,
+     "detail": "CAPE above the lid ~290 J/kg -> storm risk on the line"
     },
     {
      "no": 5,
      "name": "fuel",
      "passed": true,
-     "detail": "buoyancy below the lid ~445 J/kg -> thermals"
+     "detail": "buoyancy below the lid ~531 J/kg -> thermals"
     },
     {
      "no": 6,
      "name": "dryline found",
-     "passed": true,
-     "detail": "boundary near -101.0 deg -> start the line around -100.0 deg"
+     "passed": false,
+     "detail": "no clear surface moisture gradient - boundary position uncertain"
     }
    ],
-   "yes": 4,
-   "verdict": "4-5/6 - inspect the soundings",
-   "start_lon": -100.0,
-   "jet_kmh": 81,
+   "yes": 1,
+   "verdict": "pattern not present",
+   "start_lon": null,
+   "jet_kmh": 77,
    "course": null,
-   "jet_to": 112,
+   "jet_to": 123,
    "tail_kmh": null
   },
   {
@@ -156,46 +107,46 @@
      "no": 1,
      "name": "pattern",
      "passed": false,
-     "detail": "west-to-east MSLP rise -1.5 hPa -> no trough signal"
+     "detail": "west-to-east MSLP rise -1.4 hPa -> no trough signal"
     },
     {
      "no": 2,
      "name": "river",
      "passed": false,
-     "detail": "max low-level wind 63 km/h from 318 deg at 725 m AGL (lon -103.5) - want >=35 km/h from 140-220 deg"
+     "detail": "max low-level wind 53 km/h from 331 deg at 732 m AGL (lon -103.5) - want >=35 km/h from 140-220 deg"
     },
     {
      "no": 3,
      "name": "lid",
      "passed": true,
-     "detail": "capping inversion at 1215 m AGL"
+     "detail": "capping inversion at 1476 m AGL"
     },
     {
      "no": 4,
      "name": "hold",
      "passed": true,
-     "detail": "CAPE above the lid ~44 J/kg -> gun not loaded"
+     "detail": "CAPE above the lid ~41 J/kg -> gun not loaded"
     },
     {
      "no": 5,
      "name": "fuel",
      "passed": true,
-     "detail": "buoyancy below the lid ~663 J/kg -> thermals"
+     "detail": "buoyancy below the lid ~744 J/kg -> thermals"
     },
     {
      "no": 6,
      "name": "dryline found",
-     "passed": true,
-     "detail": "boundary near -101.0 deg -> start the line around -100.0 deg"
+     "passed": false,
+     "detail": "no clear surface moisture gradient - boundary position uncertain"
     }
    ],
-   "yes": 4,
-   "verdict": "4-5/6 - inspect the soundings",
-   "start_lon": -100.0,
-   "jet_kmh": 63,
-   "course": 0,
-   "jet_to": 138,
-   "tail_kmh": -47
+   "yes": 3,
+   "verdict": "pattern not present",
+   "start_lon": null,
+   "jet_kmh": 53,
+   "course": null,
+   "jet_to": 151,
+   "tail_kmh": null
   },
   {
    "date": "2026-12-25",
@@ -205,13 +156,13 @@
      "no": 1,
      "name": "pattern",
      "passed": true,
-     "detail": "west-to-east MSLP rise +3.0 hPa -> lee trough in the west"
+     "detail": "west-to-east MSLP rise +3.4 hPa -> lee trough in the west"
     },
     {
      "no": 2,
      "name": "river",
      "passed": true,
-     "detail": "max low-level wind 73 km/h from 217 deg at 480 m AGL (lon -99.5)"
+     "detail": "max low-level wind 75 km/h from 220 deg at 478 m AGL (lon -99.5)"
     },
     {
      "no": 3,
@@ -241,10 +192,59 @@
    "yes": 2,
    "verdict": "pattern not present",
    "start_lon": null,
-   "jet_kmh": 73,
+   "jet_kmh": 75,
    "course": null,
-   "jet_to": 37,
+   "jet_to": 40,
    "tail_kmh": null
+  },
+  {
+   "date": "2026-12-26",
+   "hour": 12,
+   "checks": [
+    {
+     "no": 1,
+     "name": "pattern",
+     "passed": false,
+     "detail": "west-to-east MSLP rise +1.2 hPa -> no trough signal"
+    },
+    {
+     "no": 2,
+     "name": "river",
+     "passed": false,
+     "detail": "max low-level wind 60 km/h from 234 deg at 435 m AGL (lon -98.5) - want >=35 km/h from 140-220 deg"
+    },
+    {
+     "no": 3,
+     "name": "lid",
+     "passed": false,
+     "detail": "inversion at 665 m AGL - outside the 1200-2800 m working band"
+    },
+    {
+     "no": 4,
+     "name": "hold",
+     "passed": true,
+     "detail": "CAPE above the lid ~6 J/kg -> gun not loaded"
+    },
+    {
+     "no": 5,
+     "name": "fuel",
+     "passed": true,
+     "detail": "buoyancy below the lid ~271 J/kg -> thermals"
+    },
+    {
+     "no": 6,
+     "name": "dryline found",
+     "passed": true,
+     "detail": "boundary near -101.0 deg -> start the line around -100.0 deg"
+    }
+   ],
+   "yes": 3,
+   "verdict": "pattern not present",
+   "start_lon": -100.0,
+   "jet_kmh": 60,
+   "course": 9,
+   "jet_to": 54,
+   "tail_kmh": 43
   }
  ]
 }
